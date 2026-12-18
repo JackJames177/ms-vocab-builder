@@ -1,0 +1,1236 @@
+/* ── Tokens ─────────────────────────────────────────────────────────────── */
+
+:root {
+  /* Warm coral palette, matching the icon. The SAT app is indigo — on a
+     shared iPad the colour alone tells you which app is open. */
+  --bg: #fbf7f4;
+  --surface: #ffffff;
+  --border: #efe2d8;
+  --text: #24170f;
+  --muted: #7a6559;
+  --accent: #c2410c;
+  --accent-soft: #fde8dc;
+  /* Text on an accent fill. White clears 5:1 on the light accent; the dark
+     theme's lighter coral needs dark text (white measured 2.3:1). */
+  --on-accent: #ffffff;
+  --track: #f1e4da;
+  --shadow: 0 1px 3px rgb(36 23 15 / 0.08);
+  /* Fill-in verdict text. Both clear 4.5:1 on the card surface. */
+  --right: #2f7a46;
+  --wrong: #b4342c;
+
+  --tabbar-h: 56px;
+  /* Widest the content column grows on a tablet. Backgrounds still run
+     edge to edge; only the content is held in. */
+  --content-max: 680px;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1a1210;
+    --surface: #261a16;
+    --border: #3d2a23;
+    --text: #f7ece6;
+    --muted: #b8a094;
+    --accent: #ff8a5c;
+    --accent-soft: #3b231a;
+    --on-accent: #24120a;
+    --track: #3b231a;
+    --shadow: none;
+    --right: #7fd39a;
+    --wrong: #ff9a8f;
+  }
+}
+
+/* ── Reset ──────────────────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  /* Kill the grey flash on tap and the rubber-band scroll that makes a
+     standalone PWA feel like a web page. */
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ── App frame ──────────────────────────────────────────────────────────── */
+
+.app {
+  /* dvh, not vh: Safari's collapsing toolbar makes vh overshoot. */
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen__header {
+  padding: calc(env(safe-area-inset-top) + 12px) max(20px, calc((100% - var(--content-max)) / 2)) 12px;
+  background: var(--bg);
+}
+
+.screen__header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.screen__body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 8px max(20px, calc((100% - var(--content-max)) / 2)) 24px;
+}
+
+/* ── Today ──────────────────────────────────────────────────────────────── */
+
+.today {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding-top: 16px;
+}
+
+.today__caption {
+  color: var(--muted);
+  text-align: center;
+  max-width: 26ch;
+}
+
+.ring__track {
+  fill: none;
+  stroke: var(--track);
+}
+
+.ring__fill {
+  fill: none;
+  stroke: var(--accent);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 400ms ease;
+}
+
+.ring__value {
+  fill: var(--text);
+  font-size: 3rem;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+.ring__label {
+  fill: var(--muted);
+  font-size: 0.875rem;
+  text-anchor: middle;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* ── Controls ───────────────────────────────────────────────────────────── */
+
+.btn {
+  min-height: 52px;
+  padding: 0 32px;
+  border-radius: 14px;
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.btn--primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  width: 100%;
+  max-width: 320px;
+}
+
+.btn--ghost {
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.btn--danger {
+  background: #b4342c;
+  color: #fff;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 100%;
+  max-width: 360px;
+}
+
+.stat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 14px 8px;
+  text-align: center;
+}
+
+.stat dt {
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.stat dd {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+/* ── Browse ─────────────────────────────────────────────────────────────── */
+
+.browse__count {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  margin-bottom: 12px;
+}
+
+.wordlist {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wordlist__item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 12px 14px;
+}
+
+.wordlist__head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.wordlist__word {
+  font-weight: 650;
+  font-size: 1.0625rem;
+}
+
+.wordlist__pos {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-style: italic;
+}
+
+.tier {
+  margin-left: auto;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.tier--2 {
+  opacity: 0.75;
+}
+
+.tier--3 {
+  opacity: 0.5;
+}
+
+.wordlist__def {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  margin-top: 3px;
+}
+
+.banner {
+  padding: calc(env(safe-area-inset-top) + 10px) 16px 10px;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.banner--warn {
+  background: #b4342c;
+  color: #fff;
+}
+
+.placeholder {
+  text-align: center;
+  color: var(--muted);
+  padding: 56px 16px;
+}
+
+.placeholder h2 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.placeholder p {
+  max-width: 34ch;
+  margin-inline: auto;
+  font-size: 0.9375rem;
+}
+
+/* ── Tab bar ────────────────────────────────────────────────────────────── */
+
+.tabbar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  /* Pad past the home indicator so the last row of controls stays tappable. */
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-inline: max(0px, calc((100% - var(--content-max)) / 2));
+}
+
+.tabbar__item {
+  min-height: var(--tabbar-h);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: var(--muted);
+  font-size: 0.6875rem;
+  font-weight: 500;
+}
+
+.tabbar__item[aria-current='page'] {
+  color: var(--accent);
+}
+
+.tabbar__item svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ── Session ────────────────────────────────────────────────────────────── */
+
+.session {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: calc(env(safe-area-inset-top) + 8px) max(16px, calc((100% - var(--content-max)) / 2))
+    calc(env(safe-area-inset-bottom) + 16px);
+}
+
+.session__bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+}
+
+.session__close {
+  color: var(--muted);
+  font-size: 1.125rem;
+  line-height: 1;
+  padding: 6px;
+  margin: -6px;
+}
+
+.session__progress {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--track);
+  overflow: hidden;
+}
+
+.session__progress-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 3px;
+  transition: width 250ms ease;
+}
+
+.session__count {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  min-width: 44px;
+  text-align: right;
+}
+
+/* The card fills the space between the top bar and the grade row. The wrap
+   exists so the speaker button can sit over the card without being inside it. */
+.card-wrap {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  display: flex;
+}
+
+.card {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.card:disabled {
+  cursor: default;
+}
+
+.card__front {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card__word {
+  font-size: 2.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.card__pos {
+  color: var(--muted);
+  font-style: italic;
+  font-size: 0.9375rem;
+}
+
+.card__hint {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.card__back {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 34ch;
+  border-top: 1px solid var(--border);
+  padding-top: 22px;
+}
+
+.card__definition {
+  font-size: 1.1875rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.card__example {
+  color: var(--text);
+  opacity: 0.85;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.card__example strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.card__related {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.875rem;
+}
+
+.card__related > div {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.card__related dt {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.card__related dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* Root and precision-set lines: set apart from the meaning by a hairline. */
+.card__extras {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.card__label {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.card__root {
+  margin: 0;
+}
+
+.card__family {
+  display: block;
+  color: var(--muted);
+}
+
+.card__set ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.card__set li {
+  color: var(--muted);
+}
+
+.card__set li b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.card__set li.is-current b {
+  color: var(--accent);
+}
+
+.card__speak {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.card__speak svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.card__speak svg path:first-child {
+  fill: currentColor;
+}
+
+.card__speak:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.grades {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding-top: 16px;
+}
+
+/* When only "Show answer" is present it should span the full width. */
+.grades > .btn--primary,
+.grades > .btn--ghost {
+  grid-column: 1 / -1;
+  max-width: none;
+}
+
+/* Fill-in rows: one button ("Next", "Show me the word") or two. */
+.grades--one {
+  grid-template-columns: 1fr;
+}
+.grades--two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grade {
+  min-height: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border-radius: 14px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.grade__label {
+  font-size: 0.9375rem;
+}
+
+.grade__interval {
+  font-size: 0.6875rem;
+  opacity: 0.85;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Darker than the SAT app's greens and blues so white labels clear 4.5:1. */
+.grade--again {
+  background: #c0433a;
+}
+/* Only on a fill-in card, after a wrong answer: "I knew what it meant". */
+.grade--hard {
+  background: #8a5a00;
+}
+.grade--good {
+  background: #2f7a46;
+}
+.grade--easy {
+  background: #3270c9;
+}
+
+/* Tablet: the shared iPad is the main device. At phone sizes the card text
+   would sit small in a large card read at arm's length, so it steps up. */
+@media (min-width: 700px) {
+  .card__word {
+    font-size: 2.75rem;
+  }
+  .card__pos {
+    font-size: 1.0625rem;
+  }
+  .card__back {
+    max-width: 40ch;
+    gap: 18px;
+  }
+  .card__definition {
+    font-size: 1.375rem;
+  }
+  .card__example {
+    font-size: 1.125rem;
+  }
+  .card__related {
+    font-size: 1rem;
+  }
+  .card__hint {
+    font-size: 1rem;
+  }
+  .grade {
+    min-height: 72px;
+  }
+  .grade__label {
+    font-size: 1.125rem;
+  }
+  .grade__interval {
+    font-size: 0.8125rem;
+  }
+}
+
+.session--done {
+  align-items: center;
+  justify-content: center;
+}
+
+.summary {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.summary__mark {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 2rem;
+}
+
+.summary__detail {
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+/* ── Search & chips ─────────────────────────────────────────────────────── */
+
+.search {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+.search::placeholder {
+  color: var(--muted);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.chip {
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.chip[aria-pressed='true'] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.pill {
+  margin-left: auto;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  text-transform: capitalize;
+}
+
+.pill--new {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.pill--learning {
+  background: #b5762a33;
+  color: #b5762a;
+}
+.pill--mastered {
+  background: #3a8a5233;
+  color: #3a8a52;
+}
+
+/* ── Stats ──────────────────────────────────────────────────────────────── */
+
+.stat-row--wide {
+  max-width: none;
+  margin-bottom: 20px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.panel__title {
+  font-size: 1rem;
+  font-weight: 650;
+  margin-bottom: 10px;
+}
+
+.panel__hint {
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin-bottom: 14px;
+}
+
+.bar {
+  display: flex;
+  height: 14px;
+  border-radius: 7px;
+  overflow: hidden;
+  background: var(--track);
+}
+
+.bar__seg {
+  min-width: 0;
+}
+.bar__seg--mastered {
+  background: #3a8a52;
+}
+.bar__seg--learning {
+  background: #b5762a;
+}
+.bar__seg--new {
+  background: var(--track);
+}
+
+.legend {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.dot--mastered {
+  background: #3a8a52;
+}
+.dot--learning {
+  background: #b5762a;
+}
+.dot--new {
+  background: var(--track);
+  border: 1px solid var(--border);
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  align-items: end;
+  height: 120px;
+}
+
+.forecast__col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  height: 100%;
+}
+
+.forecast__count {
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.forecast__bar {
+  width: 60%;
+  min-height: 3px;
+  background: var(--accent);
+  border-radius: 4px 4px 0 0;
+}
+
+.forecast__day {
+  font-size: 0.6875rem;
+  color: var(--muted);
+}
+
+.footnote {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* ── Notes & modal (backup / import) ────────────────────────────────────── */
+
+.note {
+  font-size: 0.875rem;
+  margin-top: 10px;
+}
+
+.note--ok {
+  color: #3a8a52;
+}
+
+.note--err {
+  color: #c0433a;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgb(0 0 0 / 0.5);
+}
+
+.modal__card {
+  width: 100%;
+  max-width: 360px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.modal__card h2 {
+  font-size: 1.1875rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.modal__body {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.modal__body strong {
+  color: var(--text);
+}
+
+.modal__actions {
+  display: flex;
+  gap: 10px;
+}
+
+.modal__actions .btn {
+  flex: 1;
+  max-width: none;
+  padding: 0;
+}
+
+/* ── Multiple senses on a card ──────────────────────────────────────────── */
+
+.senses {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+}
+
+.senses__item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.senses .card__definition {
+  font-size: 1.0625rem;
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.senses__num {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.senses .card__example {
+  padding-left: 28px;
+}
+
+/* Part of speech, shown before each meaning only when a card's meanings
+   aren't all the same kind of word (principal: noun, then adjective). */
+.senses__pos {
+  margin-right: 6px;
+  color: var(--muted);
+  font-size: 0.875em;
+}
+
+/* Browse: a small marker that a word carries more than one meaning. */
+.senses-tag {
+  margin-left: 6px;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+/* ── Keep studying (daily goal met) ─────────────────────────────────────── */
+
+.keepgoing {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.keepgoing__title {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.keepgoing .btn {
+  width: 100%;
+}
+
+.keepgoing__note {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  text-align: center;
+  max-width: 30ch;
+  margin-top: 2px;
+}
+
+/* Practice-mode markers inside a session. */
+.session__practice {
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  padding-bottom: 10px;
+}
+
+.summary__note {
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin-top: -4px;
+  margin-bottom: 12px;
+}
+
+.today__deferred {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  text-align: center;
+  max-width: 32ch;
+  margin-top: -8px;
+}
+
+/* Tablet step for multi-meaning cards; must follow the .senses rules above. */
+@media (min-width: 700px) {
+  .senses .card__definition {
+    font-size: 1.25rem;
+  }
+  .senses__num {
+    width: 24px;
+    height: 24px;
+    font-size: 0.8125rem;
+  }
+  .senses .card__example {
+    padding-left: 32px;
+  }
+}
+
+/* ── Fill in the blank ──────────────────────────────────────────────────── */
+
+/* Content starts at the top, not the middle, so the input stays in view
+   when the on-screen keyboard takes the bottom half of the screen. */
+.card--fill {
+  justify-content: flex-start;
+  gap: 18px;
+}
+
+.fill__label {
+  margin: 0;
+}
+
+.fill__sentence {
+  max-width: 34ch;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+}
+
+/* Fixed width: a blank as long as the answer would give away its length. */
+.fill__blank {
+  display: inline-block;
+  width: 4.5em;
+  height: 1em;
+  margin: 0 3px;
+  border-bottom: 2px solid var(--accent);
+  vertical-align: baseline;
+}
+
+strong.fill__blank {
+  width: auto;
+  height: auto;
+  margin: 0;
+  border-bottom: none;
+}
+
+.fill__blank--right {
+  color: var(--right);
+}
+
+.fill__blank--wrong {
+  color: var(--wrong);
+}
+
+.fill__clue {
+  max-width: 34ch;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.fill__form {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  max-width: 34ch;
+}
+
+/* 16px or larger, or iOS zooms the page when the field takes focus. */
+.fill__input {
+  flex: 1;
+  min-width: 0;
+  min-height: 52px;
+  padding: 0 14px;
+  font: inherit;
+  font-size: 1.25rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+}
+
+.fill__input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.fill__check {
+  flex: none;
+  width: auto;
+  padding: 0 20px;
+}
+
+.fill__note {
+  max-width: 34ch;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.fill__verdict {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 34ch;
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.fill__verdict--right {
+  color: var(--right);
+}
+
+.fill__verdict--wrong {
+  color: var(--wrong);
+}
+
+.fill__other {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-weight: 400;
+}
+
+.fill__other b {
+  color: var(--text);
+}
+
+@media (min-width: 700px) {
+  .fill__sentence {
+    max-width: 40ch;
+    font-size: 1.375rem;
+  }
+  .fill__clue {
+    max-width: 40ch;
+    font-size: 1.125rem;
+  }
+  .fill__form,
+  .fill__note,
+  .fill__verdict {
+    max-width: 40ch;
+  }
+  .fill__verdict {
+    font-size: 1.25rem;
+  }
+}
