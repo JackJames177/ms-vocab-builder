@@ -4,6 +4,8 @@ A spaced-repetition vocabulary app for middle school (grades 6–8). Installable
 to an iPad or phone home screen, works fully offline, stores everything
 on-device.
 
+Live at https://jackjames177.github.io/ms-vocab-builder/.
+
 Adapted from the [SAT Vocab Builder](https://github.com/JackJames177/sat-vocab-builder):
 same tested scheduling engine, with the content, defaults, and card made for
 an 11–14-year-old.

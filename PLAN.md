@@ -1,6 +1,6 @@
 # Middle School Vocab Builder — Build Plan
 
-Status: **Phase 3 tone pass done; the outside audit is next.** `content/deck-for-audit.md` is ready to hand to a reviewer. The parent approved five more second meanings the same day, and they're on the cards (52 words now have one). Phases 2 and 2b done; the batch exports (`content/batch-01.md` … `batch-08.md`, regenerated after the tone pass) still await the parent's read. Phases 0 and 1 approved 2026-12-18; the switch to the parent's word list and the 200 school words approved the same day (see "Change of plan").
+Status: **Live at https://jackjames177.github.io/ms-vocab-builder/ (Phase 4 done 2026-12-18).** Offline confirmed by the parent in Airplane Mode. Next: the outside audit of `content/deck-for-audit.md`, and the Phase 5 10-card kid test. The batch exports (`content/batch-01.md` … `batch-08.md`) still await the parent's read. Phases 0–3 done and approved 2026-12-18 (see "Change of plan" for the switch to the parent's word list).
 
 Project rules (non-negotiables, rename points, audience rules, content
 process) live in `CLAUDE.md`. This file records the decisions and the phase
@@ -492,11 +492,40 @@ reader, the rules, what to look for, and how to report.
    - a browser that already has SAT progress still has it, byte-for-byte,
      after using the new app.
 
+**Results (2026-12-18).** Repo: https://github.com/JackJames177/ms-vocab-builder.
+
+- **Before publishing:** I scanned every committed file, the icon files'
+  hidden data included. It looked for the child's name, test names and
+  scores, the parent's email and name, and paths on this Mac. Nothing was
+  found. `private/` is ignored by git. The commit uses the noreply address.
+- **Deploy:** GitHub ran all 16 test files, built the app and published it.
+  The live app file is byte-identical to a local build for the same address.
+- **Loads:** yes, at 375×812.
+- **Offline:** proven on the production build with its server stopped: the app
+  still loaded from the offline helper's copy. On the live site, every file
+  on the offline helper's list downloads cleanly, so it can install. The
+  Claude browser pane refuses service workers on outside sites (the SAT app
+  shows the same error there), so the parent ran the live check: **it works
+  in Airplane Mode** (2026-12-18).
+- **Saves under `ms-vocab/v1`:** a 5-card live session saved 5 words and 1
+  session there.
+- **SAT progress untouched:** SAT progress made first (2 words, 1 session)
+  had the same SHA-256 fingerprint after the Word Builder session, and the
+  SAT app still showed it. The test data was removed afterwards and the
+  browser left as found.
+- **Left for later:** GitHub warns that the workflow's actions target
+  Node.js 20, which it now runs on Node.js 24. It isn't failing. Moving to
+  newer action versions is a small follow-up, and the SAT app's workflow has
+  the same warning.
+
 ### Phase 5 — Kid test
 
 1. On the iPad, open the live address in Safari, **Add to Home Screen first**,
    then study from the icon. iOS keeps a home-screen app's storage separate
    from Safari's, so progress made in a Safari tab wouldn't carry over.
+   Then turn on Airplane Mode and open it from the icon: this is the live
+   offline check the browser pane couldn't do. **Done 2026-12-18: works in
+   Airplane Mode.**
 2. Run the 10-card hesitation check from `CLAUDE.md`. Fix the entries where
    the child hesitates.
 3. After a week or two of use, decide:
