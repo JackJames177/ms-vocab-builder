@@ -64,7 +64,7 @@ Freedom and fairness are abstract ideas; you can't hold them in your hand.
 
 *verb · school*
 
-**to slowly collect more and more of something**  
+**to collect or pile up more and more of something**  
 Snow accumulated on the driveway until it was up to my knees.
 
 - **Second example:** Over the summer, my brother accumulated a huge pile of trading cards.
@@ -204,7 +204,7 @@ A snowstorm in May was an anomaly; it almost never snows that late.
 
 *verb · school*
 
-**to expect something and get ready for it**  
+**to expect something and often get ready for it**  
 We anticipated a long line, so we got to the movie early.
 
 - **Second example:** The goalie anticipated the kick and dove to the right corner.
@@ -242,7 +242,7 @@ Flip-flops are not appropriate shoes for a hike up a rocky mountain.
 
 *adjective · school*
 
-**picked by chance or for no good reason**  
+**chosen without a good reason or rule**  
 The rule that only kids in blue shirts could play seemed totally arbitrary.
 
 - **Second example:** We picked an arbitrary number, seven, to decide who would go first.
@@ -329,7 +329,7 @@ I assumed the test was on Friday, but it was actually on Thursday.
 
 *noun · school*
 
-**an unfair liking for, or dislike of, one side**  
+**a preference for or against one side, often unfair**  
 The referee seemed to have a bias toward the home team, calling every close play their way.
 
 - **Second example:** My review of the bakery might have a bias, since my aunt owns it.
@@ -356,7 +356,7 @@ My sister is capable of fixing a flat bike tire all by herself.
 1. **something that causes an important change to happen**  
    The new library was a catalyst that got the whole town reading more.
 
-2. **a substance that speeds up a chemical reaction**  
+2. **a substance that speeds up a reaction without being used up**  
    In our lab, a catalyst made the liquid foam up much faster.
 
 - **Second example:** A friend's funny comic was the catalyst for my love of drawing.
@@ -378,10 +378,10 @@ My volcano won first place in the earth science category at the fair.
 
 *verb · school*
 
-**to name something as proof or as a source**  
+**to name where information came from, or point to evidence**  
 In your report, cite the book or website where you found each fact.
 
-- **Second example:** To prove her point, Maya cited a study about how sleep helps memory.
+- **Second example:** To back up her point, Maya cited a study about how sleep helps memory.
 - **Similar:** quote, refer to, mention
 - **Confusable with:** clarify, confirm, conserve
 
@@ -425,7 +425,7 @@ Our class collaborated with a school in Japan to make a video about recycling.
 
 *noun · school*
 
-**talk or writing that explains something, like a game or a quote**  
+**remarks that describe or explain something, like a game or a quote**  
 The announcer made lots of jokes in his commentary on the soccer game.
 
 - **Second example:** After each quote in your essay, add commentary that explains how it proves your point.
@@ -436,7 +436,7 @@ The announcer made lots of jokes in his commentary on the soccer game.
 
 *verb · school*
 
-**to force someone to do something**  
+**to force or strongly push someone to do something**  
 The heavy rain compelled us to move the picnic inside.
 
 - **Second example:** Curiosity compelled me to open the mysterious box in the attic.
@@ -482,7 +482,7 @@ Our compromise was that I pick the movie and my brother picks the snacks.
 
 *noun · school*
 
-**a general idea about how something works**  
+**a general idea about how something works or what it is**  
 The concept of gravity explains why a dropped ball falls to the ground.
 
 - **Second example:** Our teacher used orange slices to explain the concept of fractions.
@@ -559,7 +559,7 @@ The class reached a consensus: we would visit the aquarium for our field trip.
 
 *verb · school*
 
-**to save something by using less of it**  
+**to protect something or use it carefully so it isn't wasted**  
 To conserve water, we turn off the faucet while brushing our teeth.
 
 - **Second example:** The hikers conserved their energy for the steep climb at the end.

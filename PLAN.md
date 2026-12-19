@@ -1,6 +1,6 @@
 # Middle School Vocab Builder — Build Plan
 
-Status: **Live at https://jackjames177.github.io/ms-vocab-builder/ (Phase 4 done 2026-12-18).** Offline confirmed by the parent in Airplane Mode. Next: the outside audit of `content/deck-for-audit.md`, and the Phase 5 10-card kid test. The batch exports (`content/batch-01.md` … `batch-08.md`) still await the parent's read. Phases 0–3 done and approved 2026-12-18 (see "Change of plan" for the switch to the parent's word list).
+Status: **Live at https://jackjames177.github.io/ms-vocab-builder/ (Phase 4 done 2026-12-18).** Offline confirmed by the parent in Airplane Mode. Outside audit answered and fixed 2026-12-18 (`content/audit-response.md`). Next: the Phase 5 10-card kid test. The batch exports (`content/batch-01.md` … `batch-08.md`) still await the parent's read. Phases 0–3 done and approved 2026-12-18 (see "Change of plan" for the switch to the parent's word list).
 
 Project rules (non-negotiables, rename points, audience rules, content
 process) live in `CLAUDE.md`. This file records the decisions and the phase
@@ -477,6 +477,28 @@ backlog of 9 of 10 days.
 **Step 2:** `npm run export -- all` writes `content/deck-for-audit.md`. It
 holds all 400 words A–Z, with a brief for the reviewer at the top: the
 reader, the rules, what to look for, and how to report.
+
+**Step 2 results (2026-12-18).** Every point is accepted or declined with a
+reason in `content/audit-response.md`. The audit report itself stays in
+`private/`.
+
+- **P1:** all 29 accepted, as the parent approved. irony, validate and dense
+  use different wording than the audit suggested; the record says why.
+- **P2:** 37 of 52 accepted, where the old definition said something false
+  (only, always, slowly). The other 15 were declined as shades of meaning or
+  already matching the dictionary.
+- **P3:** two accepted: theory's everyday meaning, and appreciate's fill-in
+  sentence. Ten declined to keep cards short, as the parent asked.
+- **App fix:** in fill-in, another word from the card's set that isn't its
+  opposite ("ample" for "abundant") gets "close, but a more precise word fits
+  here" and another try, not a miss. Hints give a second letter when his word
+  starts the same way as the answer.
+- **Checks:**
+  - 280/280 tests pass.
+  - Every card reads at grade 8 or below; the deck averages 4.14.
+  - The look-alike audit flags 6 pairs: theory/hypothesis is in on purpose,
+    and abundant/adequate is out.
+  - Browser checks at 375×812, light and dark, passed.
 
 ### Phase 4 — Deploy (needs your OK first)
 

@@ -11,6 +11,11 @@
  *
  * A listed synonym is neither right nor wrong. It fits the meaning, so it is
  * not a miss, but it is not the word on the card. He gets another try.
+ *
+ * The same goes for another word from the card's precision set ("ample" in
+ * the blank for "abundant"): close in meaning, but the set exists to teach
+ * the more precise choice, so he gets another try with that said. A set-mate
+ * that is an opposite ("scarce" for "abundant") is still a miss.
  */
 import { formsOf, type Blank } from './blank'
 import type { Word } from './word'
@@ -22,6 +27,8 @@ export type FillOutcome =
   | 'close'
   /** A synonym from the card: not graded; try again. */
   | 'synonym'
+  /** Another word from the card's precision set, not an opposite: not graded; try again. */
+  | 'neighbor'
   | 'wrong'
 
 export interface FillResult {
@@ -122,14 +129,44 @@ export function synonymForms(synonym: string): Set<string> {
 }
 
 /**
+ * The start of the answer to show as a hint after a retry: the first letter,
+ * or more when the word he typed starts the same way, so the hint always
+ * tells the two apart ("ab" for "abundant" after "ample"). Never the whole word.
+ */
+export function retryHint(answer: string, typed: string): string {
+  const a = answer.toLowerCase()
+  const t = normalizeAnswer(typed)
+  let shared = 0
+  while (shared < a.length && shared < t.length && a[shared] === t[shared]) shared++
+  return a.slice(0, Math.max(1, Math.min(shared + 1, a.length - 1)))
+}
+
+/**
+ * The other words in a word's precision set that count as close: every
+ * set-mate except an opposite, where either word lists the other in its
+ * antonyms. Empty for a word in no set.
+ */
+export function closeSetMates(
+  word: Pick<Word, 'word' | 'antonyms'>,
+  setMembers: readonly Pick<Word, 'word' | 'antonyms'>[],
+): string[] {
+  return setMembers
+    .filter((m) => m.word !== word.word)
+    .filter((m) => !(word.antonyms ?? []).includes(m.word) && !(m.antonyms ?? []).includes(word.word))
+    .map((m) => m.word)
+}
+
+/**
  * Grade a typed answer, or return null for an empty one (nothing to grade).
- * `deckForms` comes from `deckFormIndex` over the whole deck.
+ * `deckForms` comes from `deckFormIndex` over the whole deck; `setMates` from
+ * `closeSetMates`.
  */
 export function checkFill(
   typed: string,
   word: Pick<Word, 'word' | 'synonyms'>,
   blank: Blank,
   deckForms: ReadonlyMap<string, string>,
+  setMates: readonly string[] = [],
 ): FillResult | null {
   const t = normalizeAnswer(typed)
   if (t === '') return null
@@ -146,7 +183,9 @@ export function checkFill(
   if (word.synonyms.some((s) => synonymForms(s).has(t))) return { outcome: 'synonym', expected }
 
   const other = deckForms.get(t)
-  if (other !== undefined && other !== word.word) return { outcome: 'wrong', expected, otherWord: other }
+  if (other !== undefined && other !== word.word) {
+    return { outcome: setMates.includes(other) ? 'neighbor' : 'wrong', expected, otherWord: other }
+  }
 
   for (const f of forms) {
     if (editDistance(t, f) <= slipsAllowed(f.length)) return { outcome: 'close', expected }

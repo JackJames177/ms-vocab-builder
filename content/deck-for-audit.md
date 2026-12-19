@@ -77,20 +77,20 @@ Freedom and fairness are abstract ideas; you can't hold them in your hand.
 
 *adjective · core*
 
-**more than enough; plentiful**  
+**plentiful, with lots of it around**  
 Blackberries were abundant along the trail, so we filled two whole buckets.
 
-- **Second example:** With abundant snacks in the team cooler, nobody went hungry after practice.
+- **Second example:** Pencils are abundant in our classroom: there's a whole bucket of them on every table.
 - **Similar:** plentiful, rich, overflowing
 - **Opposite:** scarce, rare
-- **Set "how much":** far more than enough
+- **Set "how much":** lots and lots of it around
 - **Confusable with:** abrupt, abstract, adequate
 
 ## accumulate
 
 *verb · school*
 
-**to slowly collect more and more of something**  
+**to collect or pile up more and more of something**  
 Snow accumulated on the driveway until it was up to my knees.
 
 - **Second example:** Over the summer, my brother accumulated a huge pile of trading cards.
@@ -137,7 +137,7 @@ It took a few weeks, but I adapted to my new school schedule.
 
 *adjective · core*
 
-**good enough, but not more**  
+**good enough for what is needed**  
 The old laptop was adequate for typing essays, but too slow for games.
 
 - **Second example:** Our small tent was adequate for one rainy night, though we wished for a bigger one.
@@ -186,7 +186,7 @@ In the chess final, Maya faced her toughest adversary: the champ from last year.
 
 *noun · core*
 
-**hard times or bad luck**  
+**hard times or serious trouble**  
 After the flood ruined their garden, the family faced adversity by replanting together.
 
 - **Second example:** Facing adversity, the young hero trained even harder after every loss.
@@ -237,7 +237,7 @@ The teacher allocated ten minutes for each group to present its project.
 
 *adjective · core*
 
-**cool and distant; keeping away from others**  
+**distant and not interested in getting close to others**  
 The new kid seemed aloof at first, but he was just shy and nervous.
 
 - **Second example:** The cat stayed aloof on top of the bookshelf, ignoring everyone at the party.
@@ -272,7 +272,7 @@ If the pool is closed, the alternative is a bike ride to the lake.
 
 *adjective · core*
 
-**having more than one possible meaning; unclear**  
+**unclear because it could mean more than one thing**  
 The test question was ambiguous, so half the class read it one way and half another.
 
 - **Second example:** The coach's ambiguous signal left the runner unsure whether to run or stay.
@@ -298,13 +298,13 @@ I'm ambivalent about moving: I'll miss my friends, but our new house has a pool.
 
 *adjective · core*
 
-**enough, or a little more than enough**  
+**plenty for what is needed**  
 We left ample time to get to the airport, so we weren't rushed at all.
 
 - **Second example:** There was ample room in the van for all six players and their bags.
 - **Similar:** plenty, enough, sufficient
 - **Opposite:** scarce, lacking
-- **Set "how much":** enough, with a little to spare
+- **Set "how much":** plenty for what you need, like time or room
 - **Confusable with:** approximate, numerous, substantial
 
 ## anecdote
@@ -322,7 +322,7 @@ Grandpa told a funny anecdote about the time his cow got loose at school.
 
 *noun · stretch*
 
-**angry, unfriendly feelings between people**  
+**angry, unfriendly feelings, often between rivals**  
 The animosity between the two rival schools made the game extra tense.
 
 - **Second example:** The animosity between our two cats lasted for months; they hissed every time they passed in the hall.
@@ -347,7 +347,7 @@ A snowstorm in May was an anomaly; it almost never snows that late.
 
 *verb · school*
 
-**to expect something and get ready for it**  
+**to expect something and often get ready for it**  
 We anticipated a long line, so we got to the movie early.
 
 - **Second example:** The goalie anticipated the kick and dove to the right corner.
@@ -390,7 +390,7 @@ The class was apathetic about the field trip until they heard it was to a water 
 2. **to be thankful for; to value**  
    I really appreciate you helping me study for the science test.
 
-- **Second example:** A painting by a famous artist usually appreciates as the years go by.
+- **Second example:** My friend's rare game card has appreciated; it's worth ten times what he paid for it.
 - **Similar:** increase, grow, gain value
 - **Opposite:** depreciate, decline
 - **Confusable with:** anticipate, accumulate, associate
@@ -439,7 +439,7 @@ Flip-flops are not appropriate shoes for a hike up a rocky mountain.
 
 *adjective · core*
 
-**close to the real number, but not exact**  
+**close to the real amount, but not exact**  
 The approximate time to bike to school is ten minutes, give or take a few.
 
 - **Second example:** The scientist gave an approximate age for the fossil: around sixty million years.
@@ -451,7 +451,7 @@ The approximate time to bike to school is ten minutes, give or take a few.
 
 *adjective · school*
 
-**picked by chance or for no good reason**  
+**chosen without a good reason or rule**  
 The rule that only kids in blue shirts could play seemed totally arbitrary.
 
 - **Second example:** We picked an arbitrary number, seven, to decide who would go first.
@@ -463,7 +463,7 @@ The rule that only kids in blue shirts could play seemed totally arbitrary.
 
 *adjective · core*
 
-**acting more important or skilled than others**  
+**acting as if you are better or more important than others**  
 The arrogant player refused to pass, sure he could beat the whole team alone.
 
 - **Second example:** In the story, the arrogant prince laughed at the farm boy, then lost the race to him.
@@ -637,7 +637,7 @@ Bewildered by the new phone, Grandma asked me to show her how it worked.
 
 *noun · school*
 
-**an unfair liking for, or dislike of, one side**  
+**a preference for or against one side, often unfair**  
 The referee seemed to have a bias toward the home team, calling every close play their way.
 
 - **Second example:** My review of the bakery might have a bias, since my aunt owns it.
@@ -699,7 +699,7 @@ The runaway shopping cart careened across the parking lot toward the curb.
 1. **something that causes an important change to happen**  
    The new library was a catalyst that got the whole town reading more.
 
-2. **a substance that speeds up a chemical reaction**  
+2. **a substance that speeds up a reaction without being used up**  
    In our lab, a catalyst made the liquid foam up much faster.
 
 - **Second example:** A friend's funny comic was the catalyst for my love of drawing.
@@ -774,10 +774,10 @@ Being circumspect, Grace looked for every possible trap on the board before movi
 
 *verb · school*
 
-**to name something as proof or as a source**  
+**to name where information came from, or point to evidence**  
 In your report, cite the book or website where you found each fact.
 
-- **Second example:** To prove her point, Maya cited a study about how sleep helps memory.
+- **Second example:** To back up her point, Maya cited a study about how sleep helps memory.
 - **Similar:** quote, refer to, mention
 - **Confusable with:** clarify, confirm, conserve
 
@@ -834,7 +834,7 @@ Our class collaborated with a school in Japan to make a video about recycling.
 
 *verb · core*
 
-**to praise in a formal or public way**  
+**to praise, often in a formal or public way**  
 The principal commended our class for collecting the most cans for the food drive.
 
 - **Second example:** The coach commended Ava for her hustle in front of the whole team.
@@ -847,7 +847,7 @@ The principal commended our class for collecting the most cans for the food driv
 
 *noun · school*
 
-**talk or writing that explains something, like a game or a quote**  
+**remarks that describe or explain something, like a game or a quote**  
 The announcer made lots of jokes in his commentary on the soccer game.
 
 - **Second example:** After each quote in your essay, add commentary that explains how it proves your point.
@@ -870,7 +870,7 @@ The compassionate nurse sat with the scared little boy until his mom arrived.
 
 *verb · school*
 
-**to force someone to do something**  
+**to force or strongly push someone to do something**  
 The heavy rain compelled us to move the picnic inside.
 
 - **Second example:** Curiosity compelled me to open the mysterious box in the attic.
@@ -969,7 +969,7 @@ Our compromise was that I pick the movie and my brother picks the snacks.
 
 *noun · school*
 
-**a general idea about how something works**  
+**a general idea about how something works or what it is**  
 The concept of gravity explains why a dropped ball falls to the ground.
 
 - **Second example:** Our teacher used orange slices to explain the concept of fractions.
@@ -1037,7 +1037,7 @@ The principal condemned the graffiti on the gym wall and asked who did it.
 
 *verb · core*
 
-**to tell a secret to someone you trust**  
+**to share secrets or private feelings with someone you trust**  
 Zoe confided in her older sister that she was nervous about the tryouts.
 
 - **Second example:** The young wizard confided his plan only to his loyal best friend.
@@ -1124,7 +1124,7 @@ One consequence of staying up late was falling asleep in math class.
 
 *verb · school*
 
-**to save something by using less of it**  
+**to protect something or use it carefully so it isn't wasted**  
 To conserve water, we turn off the faucet while brushing our teeth.
 
 - **Second example:** The hikers conserved their energy for the steep climb at the end.
@@ -1276,11 +1276,11 @@ The author uses short, choppy sentences to convey the hero's panic.
 
 *noun · school*
 
-**a connection where two things change together**  
-We found a correlation between hours of sleep and test scores.
+**when two things change together, though one may not cause the other**  
+Ice cream sales and sunburns rise together, but that correlation doesn't mean ice cream causes sunburns.
 
-- **Second example:** There's a correlation between hot days and how much ice cream the shop sells.
-- **Similar:** link, relationship, connection
+- **Second example:** Our class graph showed a correlation: the colder the day, the fewer kids played outside at recess.
+- **Similar:** link, pattern, relationship, connection
 - **Confusable with:** connotation, proportion, consensus
 
 ## counterargument
@@ -1315,7 +1315,7 @@ A strong essay answers the counterargument instead of just ignoring it.
 
 *noun · core*
 
-**proof that someone has the training to do something**  
+**proof that someone has the training or skills to do something**  
 Before she could start, the new lifeguard showed her credentials from the safety course.
 
 - **Second example:** To ref the little kids' games, Owen had to show his credentials from the junior referee class.
@@ -1375,7 +1375,7 @@ Water is crucial on a long hike, so pack at least two bottles.
 
 *adjective · stretch*
 
-**believing people only act for selfish reasons**  
+**expecting people to act for selfish reasons**  
 Jay is so cynical that he thinks the new kid is only nice to get free snacks.
 
 - **Second example:** The cynical old wizard was sure his helper was only being nice to steal his spell book.
@@ -1440,7 +1440,7 @@ The photo finish gave a definitive answer: Ava won by an inch.
 Dejected after losing the spelling bee, Omar sat quietly on the bus ride home.
 
 - **Second example:** The team walked off the field dejected, heads down, after the last-second goal.
-- **Similar:** discouraged, downcast, gloomy, sad
+- **Similar:** discouraged, sad, gloomy, disappointed
 - **Opposite:** cheerful, hopeful
 - **Word parts:** de (down) + ject (throw) (family: ject = throw)
 - **Confusable with:** bewildered, defiant, deliberate
@@ -1469,6 +1469,9 @@ Dejected after losing the spelling bee, Omar sat quietly on the bus ride home.
 
 2. **hard to understand**  
    The science article was so dense that I had to read it twice.
+
+3. **heavy for its size**  
+   A golf ball is denser than a ping-pong ball, so it sinks in water while the ping-pong ball floats.
 
 - **Second example:** A dense crowd filled the stadium, so we squeezed through to our seats.
 - **Similar:** thick, compact, crowded
@@ -1514,7 +1517,7 @@ Despondent after the storm wrecked their tree house, the kids almost gave up.
 
 *verb · school*
 
-**to slowly get worse**  
+**to get worse in condition or quality**  
 Left out in the rain, the cardboard fort deteriorated into a soggy mess.
 
 - **Second example:** The weather deteriorated, so the coach called off practice.
@@ -1727,7 +1730,7 @@ We stayed inside for the duration of the thunderstorm.
 
 *adjective · school*
 
-**full of energy and always changing**  
+**full of energy, or changing a lot**  
 Our dynamic coach kept practice fun with new drills every day.
 
 - **Second example:** A city is a dynamic place, with new shops opening every month.
@@ -1783,7 +1786,7 @@ Rosa was elated when she found out she made the all-star team.
 - **Second example:** Elated by the snow day, the twins ran outside in their pajamas.
 - **Similar:** thrilled, overjoyed, ecstatic, excited
 - **Opposite:** miserable, crushed
-- **Set "happiness":** bursting with happy excitement inside
+- **Set "happiness":** bursting with happy excitement
 - **Confusable with:** eloquent, irate, exasperated
 
 ## element
@@ -1793,8 +1796,8 @@ Rosa was elated when she found out she made the all-star team.
 1. **one basic part of something bigger**  
    Surprise is a key element of a good magic trick.
 
-2. **a basic substance, like gold or oxygen**  
-   Oxygen is an element that we need to breathe.
+2. **a substance made of just one kind of atom, like oxygen**  
+   Gold is an element, so a pure gold nugget is made of nothing but gold atoms.
 
 - **Second example:** Every story has the same basic elements: characters, a setting, and a problem to solve.
 - **Similar:** piece, component, ingredient
@@ -1829,7 +1832,7 @@ Her eloquent speech about saving the park made the whole crowd clap.
 
 *verb · school*
 
-**to appear after being hidden**  
+**to appear from out of sight, or to become known**  
 A moth emerged from its cocoon and slowly opened its wings.
 
 - **Second example:** After weeks of rain, the sun finally emerged from behind the clouds.
@@ -1841,7 +1844,7 @@ A moth emerged from its cocoon and slowly opened its wings.
 
 *verb · core*
 
-**to send out light, heat, sound, or a smell**  
+**to send out light, heat, sound, gas, or smells**  
 Fireflies emit a soft glow on summer nights in our backyard.
 
 - **Second example:** The smoke detector will emit a loud beep when its battery is low.
@@ -1944,10 +1947,10 @@ The seesaw reached equilibrium when the heavier kid scooted closer to the middle
 
 *adjective · stretch*
 
-**fair to everyone**  
-To be equitable, Mom gave each of us the same number of chores.
+**fair to everyone, even if not exactly equal**  
+Mom keeps our chores equitable: my older brother mows the lawn, and I water the plants.
 
-- **Second example:** The coach made an equitable plan so every player got the same time on the field.
+- **Second example:** The teacher's equitable plan gave bigger groups more supplies, so each group had what it needed.
 - **Similar:** fair, just, even-handed
 - **Opposite:** unfair, biased
 - **Word parts:** equ (equal) + itable (able to be) (family: equ = equal)
@@ -1988,7 +1991,7 @@ The bus driver's erratic schedule meant we never knew when to wait at the stop.
 - **Second example:** Our quarterback's passes were erratic: one sailed over everyone's heads, and the next bounced off the grass.
 - **Similar:** unpredictable, irregular, uneven
 - **Opposite:** consistent, steady
-- **Set "how often":** all over the place, with no pattern
+- **Set "how often":** all over the place and hard to predict
 - **Confusable with:** dynamic, arbitrary, impulsive
 
 ## erupt
@@ -2055,7 +2058,7 @@ The smell of pine trees always evokes memories of camping with Grandpa.
 
 *verb · school*
 
-**to change slowly over a long time**  
+**to change and develop over time**  
 Over millions of years, whales evolved from animals that once walked on land.
 
 - **Second example:** Our club's simple idea evolved into a huge school-wide event.
@@ -2066,7 +2069,7 @@ Over millions of years, whales evolved from animals that once walked on land.
 
 *verb · school*
 
-**to make something seem bigger or better than it is**  
+**to make something seem bigger, better, or worse than it is**  
 Max exaggerates; he said the fish he caught was as big as a car.
 
 - **Second example:** Don't exaggerate the story. Just say what really happened.
@@ -2283,7 +2286,7 @@ The dog showed great fidelity, waiting by the door every day for its owner.
 
 *adjective · school*
 
-**using words in a creative way, not their exact meaning**  
+**using words in a way that isn't meant word for word**  
 'It's raining cats and dogs' is a figurative way to say it's raining hard.
 
 - **Second example:** When Coach said we had fire in our bellies, he was being figurative.
@@ -2543,7 +2546,7 @@ The sled hurtled down the icy hill and crashed into a snowbank.
 
 *noun · core*
 
-**an idea that can be tested**  
+**a possible explanation or prediction that can be tested**  
 Our hypothesis was that plants grow faster with music, so we tested it for a month.
 
 - **Second example:** Each team wrote a hypothesis about which paper towel would soak up the most water.
@@ -2607,7 +2610,7 @@ His excuse that a goat ate his homework was implausible, and the teacher knew it
 
 *adjective · school*
 
-**suggested but not said out loud**  
+**hinted at but not stated directly**  
 Mom didn't say no, but her frown was an implicit warning.
 
 - **Second example:** The message in the story is implicit: being kind matters more than winning.
@@ -2631,7 +2634,7 @@ When Mom asked if my room was clean, she was implying that it wasn't.
 
 *verb · core*
 
-**to force a rule or a job on others**  
+**to force a rule, limit, or punishment on others**  
 The coach imposed a new rule: no phones on the bus to games.
 
 - **Second example:** After the food fight, the lunch monitor imposed a silent lunch for the rest of the week.
@@ -2918,7 +2921,7 @@ The heart and lungs are internal organs, protected by the ribs.
 
 *verb · core*
 
-**to explain what something means**  
+**to understand or explain what something means**  
 We had to interpret the poem and explain what the storm stood for.
 
 - **Second example:** My friends and I interpret the movie's ending in totally different ways: was it all a dream?
@@ -2968,8 +2971,11 @@ The irate neighbor yelled at us after our ball smashed his window.
 
 *noun · school*
 
-**when what is said or what happens is opposite to what's expected**  
-In a funny bit of irony, the swim coach couldn't swim.
+1. **when what happens is the opposite of what you'd expect**  
+   In a funny bit of irony, the swim coach couldn't swim.
+
+2. **saying the opposite of what you really mean**  
+   Rain poured down all day. Dad said, 'Great day for a picnic,' with irony in his voice.
 
 - **Second example:** It was pure irony when the umbrella shop's roof started leaking.
 - **Similar:** twist, reversal, sarcasm
@@ -2979,13 +2985,13 @@ In a funny bit of irony, the swim coach couldn't swim.
 
 *adjective · core*
 
-**joyful and celebrating out loud**  
+**very joyful, especially after a win**  
 The jubilant fans ran onto the field after the last-second goal.
 
 - **Second example:** Jubilant shouts filled the hallway when the principal announced a snow day.
 - **Similar:** joyful, triumphant, exultant
 - **Opposite:** gloomy, sorrowful
-- **Set "happiness":** happy and celebrating where everyone can see
+- **Set "happiness":** joy after a win, often shown by celebrating
 - **Confusable with:** resilient, reluctant, tenacious
 
 ## justify
@@ -3052,7 +3058,7 @@ Ms. Kim gave a lucid explanation of fractions that finally made sense to me.
 
 *verb · core*
 
-**to jump forward suddenly to reach something**  
+**to move suddenly and with force toward something**  
 The goalie lunged to her left and caught the ball with one hand.
 
 - **Second example:** Our dog lunged at the squirrel, but the leash stopped him short.
@@ -3203,7 +3209,7 @@ We modified the recipe by using honey instead of sugar.
 1. **the push that keeps something moving forward or growing**  
    After two quick goals, our team had all the momentum.
 
-2. **the amount of motion an object has from its mass and speed**  
+2. **an object's mass times its speed, in the direction it moves**  
    The heavy sled had so much momentum that it slid across the whole pond.
 
 - **Second example:** The plan for a new skatepark gained momentum when hundreds of kids signed up to help.
@@ -3302,7 +3308,7 @@ Our town is notorious for its potholes, which can swallow a bike tire.
 
 - **Second example:** The notorious pirate was wanted in every port along the coast.
 - **Similar:** infamous, disreputable, scandalous
-- **Opposite:** respected, admired
+- **Opposite:** respected, admired, obscure
 - **Set "fame":** famous for something bad
 - **Confusable with:** nostalgic, negligible, malicious
 
@@ -3310,7 +3316,7 @@ Our town is notorious for its potholes, which can swallow a bike tire.
 
 *adjective · core*
 
-1. **new and different from anything before**  
+1. **new and different from the usual**  
    Using drones to plant trees is a novel idea that a lot of people are excited about.
 
 2. **a long story about made-up people and events** *(noun)*  
@@ -3379,7 +3385,7 @@ The lake has numerous islands, so we explored a new one each day.
 
 *adjective · school*
 
-**no longer used because something newer replaced it**  
+**out of date and no longer used or useful**  
 Flip phones are almost obsolete now that most people have smartphones.
 
 - **Second example:** The old map was obsolete; half the roads on it had changed.
@@ -3402,7 +3408,7 @@ A fallen tree was an obstacle on the trail, so we climbed over it.
 
 *adjective · stretch*
 
-**stubbornly refusing to change your mind**  
+**stubbornly refusing to change your mind or give in**  
 The obstinate mule would not cross the stream, no matter how hard we pulled.
 
 - **Second example:** No matter what we say, my obstinate friend Omar still insists that pizza counts as a vegetable.
@@ -3441,7 +3447,7 @@ Don't omit your name from the test, or the teacher won't know whose it is.
 
 *noun · school*
 
-**something that seems impossible but may still be true**  
+**a statement that seems to go against itself but may be true**  
 Here's a paradox: the more you learn, the more you realize you don't know.
 
 - **Second example:** The saying 'less is more' is a paradox: it sounds wrong, yet fewer words often make writing stronger.
@@ -3471,7 +3477,7 @@ When you hike, staying together is paramount; never wander off alone.
 
 - **Second example:** For the goalie, keeping her eyes on the ball was paramount.
 - **Similar:** supreme, foremost, chief
-- **Opposite:** minor, unimportant
+- **Opposite:** unimportant, trivial, negligible
 - **Set "how important":** the most important of all
 - **Confusable with:** prominent, profound, redundant
 
@@ -3527,7 +3533,7 @@ Telling the story from the dog's perspective made it funny.
 
 *noun · school*
 
-**one step in a longer process, like a life cycle**  
+**one part or period in a longer process or cycle**  
 Learning to crawl is one phase of a baby's growth; walking comes next.
 
 - **Second example:** The moon goes through phases, from a thin sliver to a full circle.
@@ -3538,7 +3544,7 @@ Learning to crawl is one phase of a baby's growth; walking comes next.
 
 *noun · core*
 
-**something that can be seen happening, often unusual**  
+**something that happens or exists and can be observed**  
 The northern lights are a phenomenon that paints the night sky green and purple.
 
 - **Second example:** Glowing ocean waves are a natural phenomenon caused by tiny living things that light up.
@@ -3708,7 +3714,7 @@ I had previously visited the zoo, so I knew where the penguins were.
 1. **main; most important**  
    The primary reason I joined the team was to make new friends.
 
-2. **made by someone who was there when it happened**  
+2. **made at the time it happened, or by someone who was there**  
    A diary kept by a pioneer kid on the trail west is a primary source, since she was really there.
 
 - **Second example:** The river is the primary water supply for our town, so a dry summer worries everyone.
@@ -3757,7 +3763,7 @@ You need prior permission from a parent to go on the field trip.
 
 *verb · school*
 
-**to decide what matters most and do it first**  
+**to decide what matters most and put it first**  
 With three tests this week, I prioritized studying for math, my hardest class.
 
 - **Second example:** Coach told us to prioritize sleep before the big game.
@@ -3768,7 +3774,7 @@ With three tests this week, I prioritized studying for math, my hardest class.
 
 *noun · school*
 
-**a set of steps for doing something the right way**  
+**an official or usual set of steps for doing something**  
 Our fire drill procedure is simple: line up, stay quiet, and walk outside.
 
 - **Second example:** The science lab has a safety procedure for using the burners.
@@ -3911,7 +3917,7 @@ Ava plans to pursue her dream of becoming a vet.
 2. **a comeback after falling behind**  
    Down by twelve, our team made a huge rally in the fourth quarter to win.
 
-3. **a long exchange of hits in tennis or volleyball**  
+3. **a back-and-forth of hits in tennis or volleyball**  
    The crowd held its breath during a thirty-shot rally.
 
 - **Second example:** Hundreds of people came to the rally to save the old library.
@@ -3985,7 +3991,7 @@ Sam refuted the rumor by showing everyone the real photo.
 The dial on the oven regulates how hot it gets inside.
 
 - **Second example:** Sweating helps your body regulate its heat on a hot day.
-- **Similar:** manage, govern, adjust
+- **Similar:** manage, control, govern, adjust
 - **Confusable with:** generate, simulate, replicate
 
 ## relatively
@@ -4027,13 +4033,13 @@ The puppy wouldn't relinquish my sock, no matter how many treats I offered.
 
 *adjective · core*
 
-**not wanting to do something, so slow to do it**  
+**not wanting to do something**  
 Reluctant to leave the pool, the kids swam one more lap before getting out.
 
 - **Second example:** Our dog is always reluctant to get in the car, since it usually means the vet.
 - **Similar:** unwilling, grudging, slow
 - **Opposite:** eager, willing
-- **Set "willingness":** doesn't want to, so drags their feet
+- **Set "willingness":** doesn't want to, but may do it anyway
 - **Confusable with:** relevant, jubilant, resolute
 
 ## renowned
@@ -4174,7 +4180,7 @@ The library revoked my card after I lost three books.
 
 *adjective · school*
 
-**very strict and demanding**  
+**very thorough and demanding**  
 Training for the swim team is rigorous: two hours in the pool every morning.
 
 - **Second example:** Scientists use rigorous tests before they trust a new medicine.
@@ -4280,7 +4286,7 @@ Her apology was sincere; you could tell she felt bad about the mix-up.
 
 *adjective · core*
 
-**doubting something until there is proof**  
+**doubting something until there is good evidence**  
 I was skeptical when my brother said he saw a bear in our backyard.
 
 - **Second example:** The judges were skeptical of the robot until it actually solved the maze.
@@ -4344,13 +4350,13 @@ We speculated about who the new teacher would be.
 
 *adjective · core*
 
-**happening only now and then**  
+**happening once in a while, with no regular pattern**  
 We heard sporadic thunder all afternoon, but it never really rained.
 
 - **Second example:** His practice was sporadic, so his piano playing didn't improve much.
 - **Similar:** occasional, scattered, irregular
-- **Opposite:** constant, regular
-- **Set "how often":** only now and then, with long gaps
+- **Opposite:** constant, regular, consistent
+- **Set "how often":** every so often, at no set times
 - **Confusable with:** scarce, significant, stagnant
 
 ## stagnant
@@ -4369,13 +4375,13 @@ The stagnant pond smelled bad and was full of mosquitoes.
 
 *adjective · core*
 
-**loyal and not changing, even when it is hard**  
+**staying loyal or firm, even when it is hard**  
 My best friend stayed steadfast, sticking by me when everyone else left.
 
 - **Second example:** The steadfast fans cheered for their team through a whole losing season.
 - **Similar:** loyal, faithful, devoted
 - **Opposite:** disloyal, fickle
-- **Set "won't change":** staying loyal to a person or a cause
+- **Set "won't change":** loyal and firm through hard times
 - **Confusable with:** stagnant, sincere, tenacious
 
 ## stem
@@ -4404,7 +4410,7 @@ The stingy king kept all the gold for himself and gave the villagers nothing.
 
 - **Second example:** Don't be stingy with the popcorn; pass the bowl around!
 - **Similar:** cheap, selfish, tightfisted
-- **Opposite:** generous, giving
+- **Opposite:** generous, giving, extravagant
 - **Set "money":** unwilling to spend or share, which is a bad thing
 - **Confusable with:** smug, sullen, stagnant
 
@@ -4550,11 +4556,11 @@ In your report, synthesize facts from three books into one big idea.
 
 *adjective · school*
 
-**real enough to touch or clearly see**  
+**real enough to touch, or clear enough to measure**  
 A trophy is a tangible reward you can hold in your hands.
 
 - **Second example:** After a month of practice, I saw tangible progress in my drawing.
-- **Similar:** touchable, concrete, physical
+- **Similar:** touchable, concrete, physical, real
 - **Opposite:** abstract, imaginary
 - **Confusable with:** transient, negligible, durable
 
@@ -4623,7 +4629,7 @@ My dog has a tendency to bark at every squirrel.
 
 *noun · school*
 
-1. **a nervous or uneasy feeling between people**  
+1. **a nervous or uneasy feeling, often between people**  
    You could feel the tension in the room before the coach read the team list.
 
 2. **tightness in a rope, wire, or muscle**  
@@ -4650,32 +4656,35 @@ Our plans for Saturday are tentative; they depend on the weather.
 
 *adjective · stretch*
 
-**so short that it seems unfriendly**  
+**using very few words, often in a way that seems rude**  
 Mom's terse text, 'Home. Now.', told me I was in trouble.
 
 - **Second example:** The coach gave a terse answer, 'We lost,' and walked away.
 - **Similar:** curt, clipped, short
-- **Opposite:** chatty, wordy
-- **Set "how many words":** short in a way that seems unfriendly
+- **Opposite:** chatty, wordy, verbose
+- **Set "how many words":** short in a way that can seem rude
 - **Confusable with:** tedious, timid, tentative
 
 ## theme
 
 *noun · school*
 
-**the message or life lesson a story shares**  
+**a big idea or message that runs through a story**  
 The theme of the book is that true friends stick together.
 
 - **Second example:** Courage is a theme that comes up in all of her stories.
-- **Similar:** message, lesson, moral
+- **Similar:** message, central idea, main idea
 - **Confusable with:** thesis, theory, tendency
 
 ## theory
 
 *noun · school*
 
-**an explanation of why something happens, based on evidence**  
-The theory of gravity explains why the planets circle the sun.
+1. **a well-tested explanation backed by lots of evidence**  
+   The theory of gravity explains why the planets circle the sun.
+
+2. **an everyday guess about why something happened**  
+   My theory is that the dog hid my missing sock, since he loves to steal laundry.
 
 - **Second example:** The theory that Earth's crust is made of moving plates explains why earthquakes happen.
 - **Similar:** explanation, idea, model
@@ -4924,11 +4933,11 @@ His directions were so vague that we got lost twice.
 
 *verb · school*
 
-**to show that something is true or right**  
+**to back up something with good evidence or reasons**  
 The experiment validated our idea that plants grow toward light.
 
 - **Second example:** The tally chart validated Leah's guess: tacos really were the class's favorite lunch.
-- **Similar:** prove, support, back
+- **Similar:** confirm, support, back up
 - **Confusable with:** evaluate, replicate, facilitate
 
 ## variable
@@ -4962,7 +4971,7 @@ My verbose essay was three pages long, but it only had one real idea.
 
 *noun · core*
 
-**a final decision or judgment**  
+**a final decision or judgment, like one made in court**  
 After tasting all the pies, the judges' verdict was that Grandma's apple pie won.
 
 - **Second example:** The class gave its verdict on the new lunch menu: thumbs down.
@@ -5010,7 +5019,7 @@ Baby turtles are vulnerable as they race across the sand to the sea.
 
 *adjective · stretch*
 
-**longing for something you can't have**  
+**longing for something, with a gentle sadness**  
 Lily gave a wistful look at the puppies in the pet store window.
 
 - **Second example:** Watching the older kids leave for camp, my little brother felt wistful.
@@ -5022,7 +5031,7 @@ Lily gave a wistful look at the puppies in the pet store window.
 
 *adjective · core*
 
-1. **meant to make someone feel small or foolish**  
+1. **so harsh it makes someone feel small or foolish**  
    My sister gave me a withering look when I told her joke wrong in front of her friends.
 
 2. **drying up and shrinking**  

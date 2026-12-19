@@ -1,8 +1,8 @@
 import { useState, type FormEvent } from 'react'
 import type { Blank } from '../data/blank'
-import { checkFill, deckFormIndex, type FillResult } from '../data/fill'
+import { checkFill, closeSetMates, deckFormIndex, retryHint, type FillResult } from '../data/fill'
 import type { Word } from '../data/word'
-import { WORDS } from '../data/words'
+import { PRECISION_SETS, WORDS } from '../data/words'
 import { FILL_RIGHT_GRADE, FILL_SLIP_GRADE, FILL_WRONG_BUTTONS } from '../lib/grades'
 import type { DayKey } from '../srs/day'
 import { schedule } from '../srs/scheduler'
@@ -26,6 +26,12 @@ interface Props {
   speak: ((text: string) => void) | null
 }
 
+/** An answer that earned another try: a synonym, or a close word from the card's set. */
+interface Retry {
+  typed: string
+  outcome: 'synonym' | 'neighbor'
+}
+
 /** What happened when he checked, or gave up. `typed` is empty after "Show me". */
 interface Answered {
   result: FillResult
@@ -43,18 +49,19 @@ interface Answered {
  */
 export function FillInCard({ word, blank, progress, settings, today, practice, onGrade, speak }: Props) {
   const [typed, setTyped] = useState('')
-  const [retry, setRetry] = useState<string | null>(null)
+  const [retry, setRetry] = useState<Retry | null>(null)
   const [answered, setAnswered] = useState<Answered | null>(null)
 
   const check = (e: FormEvent) => {
     e.preventDefault()
-    const result = checkFill(typed, word, blank, DECK_FORMS)
+    const set = word.precisionSet ? (PRECISION_SETS.get(word.precisionSet.name) ?? []) : []
+    const result = checkFill(typed, word, blank, DECK_FORMS, closeSetMates(word, set))
     if (result === null) return
-    if (result.outcome === 'synonym') {
+    if (result.outcome === 'synonym' || result.outcome === 'neighbor') {
       // Fits the meaning, so not a miss: say so, give the first letter, and
       // let him try again. The hint comes only after he has shown he knows
       // the meaning, so his first try is never cued.
-      setRetry(typed.trim())
+      setRetry({ typed: typed.trim(), outcome: result.outcome })
       setTyped('')
       return
     }
@@ -111,8 +118,10 @@ export function FillInCard({ word, blank, progress, settings, today, practice, o
               </form>
               {retry && (
                 <p className="fill__note" role="status">
-                  “{retry}” fits the meaning, but it’s not the word we’re looking for. Hint: it
-                  starts with “{blank.answer[0].toLowerCase()}”.
+                  {retry.outcome === 'neighbor'
+                    ? `“${retry.typed}” is close, but a more precise word fits here.`
+                    : `“${retry.typed}” fits the meaning, but it’s not the word we’re looking for.`}{' '}
+                  Hint: it starts with “{retryHint(blank.answer, retry.typed)}”.
                 </p>
               )}
             </>

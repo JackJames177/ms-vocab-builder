@@ -39,20 +39,20 @@ To change one, name the word and say what's wrong; I'll rewrite it and re-run th
 
 *adjective · core*
 
-**more than enough; plentiful**  
+**plentiful, with lots of it around**  
 Blackberries were abundant along the trail, so we filled two whole buckets.
 
-- **Second example:** With abundant snacks in the team cooler, nobody went hungry after practice.
+- **Second example:** Pencils are abundant in our classroom: there's a whole bucket of them on every table.
 - **Similar:** plentiful, rich, overflowing
 - **Opposite:** scarce, rare
-- **Set "how much":** far more than enough
+- **Set "how much":** lots and lots of it around
 - **Confusable with:** abrupt, abstract, adequate
 
 ## adequate
 
 *adjective · core*
 
-**good enough, but not more**  
+**good enough for what is needed**  
 The old laptop was adequate for typing essays, but too slow for games.
 
 - **Second example:** Our small tent was adequate for one rainy night, though we wished for a bigger one.
@@ -77,7 +77,7 @@ In the chess final, Maya faced her toughest adversary: the champ from last year.
 
 *noun · core*
 
-**hard times or bad luck**  
+**hard times or serious trouble**  
 After the flood ruined their garden, the family faced adversity by replanting together.
 
 - **Second example:** Facing adversity, the young hero trained even harder after every loss.
@@ -105,7 +105,7 @@ After the flood ruined their garden, the family faced adversity by replanting to
 
 *adjective · core*
 
-**cool and distant; keeping away from others**  
+**distant and not interested in getting close to others**  
 The new kid seemed aloof at first, but he was just shy and nervous.
 
 - **Second example:** The cat stayed aloof on top of the bookshelf, ignoring everyone at the party.
@@ -117,7 +117,7 @@ The new kid seemed aloof at first, but he was just shy and nervous.
 
 *adjective · core*
 
-**having more than one possible meaning; unclear**  
+**unclear because it could mean more than one thing**  
 The test question was ambiguous, so half the class read it one way and half another.
 
 - **Second example:** The coach's ambiguous signal left the runner unsure whether to run or stay.
@@ -143,20 +143,20 @@ I'm ambivalent about moving: I'll miss my friends, but our new house has a pool.
 
 *adjective · core*
 
-**enough, or a little more than enough**  
+**plenty for what is needed**  
 We left ample time to get to the airport, so we weren't rushed at all.
 
 - **Second example:** There was ample room in the van for all six players and their bags.
 - **Similar:** plenty, enough, sufficient
 - **Opposite:** scarce, lacking
-- **Set "how much":** enough, with a little to spare
+- **Set "how much":** plenty for what you need, like time or room
 - **Confusable with:** approximate, numerous, substantial
 
 ## animosity
 
 *noun · stretch*
 
-**angry, unfriendly feelings between people**  
+**angry, unfriendly feelings, often between rivals**  
 The animosity between the two rival schools made the game extra tense.
 
 - **Second example:** The animosity between our two cats lasted for months; they hissed every time they passed in the hall.
@@ -201,7 +201,7 @@ The class was apathetic about the field trip until they heard it was to a water 
 2. **to be thankful for; to value**  
    I really appreciate you helping me study for the science test.
 
-- **Second example:** A painting by a famous artist usually appreciates as the years go by.
+- **Second example:** My friend's rare game card has appreciated; it's worth ten times what he paid for it.
 - **Similar:** increase, grow, gain value
 - **Opposite:** depreciate, decline
 - **Confusable with:** anticipate, accumulate, associate
@@ -223,7 +223,7 @@ Mia felt apprehensive before her first piano recital, but she played perfectly.
 
 *adjective · core*
 
-**close to the real number, but not exact**  
+**close to the real amount, but not exact**  
 The approximate time to bike to school is ten minutes, give or take a few.
 
 - **Second example:** The scientist gave an approximate age for the fossil: around sixty million years.
@@ -235,7 +235,7 @@ The approximate time to bike to school is ten minutes, give or take a few.
 
 *adjective · core*
 
-**acting more important or skilled than others**  
+**acting as if you are better or more important than others**  
 The arrogant player refused to pass, sure he could beat the whole team alone.
 
 - **Second example:** In the story, the arrogant prince laughed at the farm boy, then lost the race to him.
@@ -435,7 +435,7 @@ Being circumspect, Grace looked for every possible trap on the board before movi
 
 *verb · core*
 
-**to praise in a formal or public way**  
+**to praise, often in a formal or public way**  
 The principal commended our class for collecting the most cans for the food drive.
 
 - **Second example:** The coach commended Ava for her hustle in front of the whole team.
@@ -539,7 +539,7 @@ The principal condemned the graffiti on the gym wall and asked who did it.
 
 *verb · core*
 
-**to tell a secret to someone you trust**  
+**to share secrets or private feelings with someone you trust**  
 Zoe confided in her older sister that she was nervous about the tryouts.
 
 - **Second example:** The young wizard confided his plan only to his loyal best friend.
@@ -661,7 +661,7 @@ The author uses short, choppy sentences to convey the hero's panic.
 
 *noun · core*
 
-**proof that someone has the training to do something**  
+**proof that someone has the training or skills to do something**  
 Before she could start, the new lifeguard showed her credentials from the safety course.
 
 - **Second example:** To ref the little kids' games, Owen had to show his credentials from the junior referee class.

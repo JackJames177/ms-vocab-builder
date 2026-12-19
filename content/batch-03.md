@@ -178,7 +178,7 @@ The intermittent beeping from the smoke alarm kept us awake all night.
 
 *verb · core*
 
-**to explain what something means**  
+**to understand or explain what something means**  
 We had to interpret the poem and explain what the storm stood for.
 
 - **Second example:** My friends and I interpret the movie's ending in totally different ways: was it all a dream?
@@ -228,13 +228,13 @@ The irate neighbor yelled at us after our ball smashed his window.
 
 *adjective · core*
 
-**joyful and celebrating out loud**  
+**very joyful, especially after a win**  
 The jubilant fans ran onto the field after the last-second goal.
 
 - **Second example:** Jubilant shouts filled the hallway when the principal announced a snow day.
 - **Similar:** joyful, triumphant, exultant
 - **Opposite:** gloomy, sorrowful
-- **Set "happiness":** happy and celebrating where everyone can see
+- **Set "happiness":** joy after a win, often shown by celebrating
 - **Confusable with:** resilient, reluctant, tenacious
 
 ## loquacious
@@ -267,7 +267,7 @@ Ms. Kim gave a lucid explanation of fractions that finally made sense to me.
 
 *verb · core*
 
-**to jump forward suddenly to reach something**  
+**to move suddenly and with force toward something**  
 The goalie lunged to her left and caught the ball with one hand.
 
 - **Second example:** Our dog lunged at the squirrel, but the leash stopped him short.
@@ -420,7 +420,7 @@ Our town is notorious for its potholes, which can swallow a bike tire.
 
 - **Second example:** The notorious pirate was wanted in every port along the coast.
 - **Similar:** infamous, disreputable, scandalous
-- **Opposite:** respected, admired
+- **Opposite:** respected, admired, obscure
 - **Set "fame":** famous for something bad
 - **Confusable with:** nostalgic, negligible, malicious
 
@@ -428,7 +428,7 @@ Our town is notorious for its potholes, which can swallow a bike tire.
 
 *adjective · core*
 
-1. **new and different from anything before**  
+1. **new and different from the usual**  
    Using drones to plant trees is a novel idea that a lot of people are excited about.
 
 2. **a long story about made-up people and events** *(noun)*  
@@ -459,7 +459,7 @@ Our town is notorious for its potholes, which can swallow a bike tire.
 
 *adjective · stretch*
 
-**stubbornly refusing to change your mind**  
+**stubbornly refusing to change your mind or give in**  
 The obstinate mule would not cross the stream, no matter how hard we pulled.
 
 - **Second example:** No matter what we say, my obstinate friend Omar still insists that pizza counts as a vegetable.
@@ -503,7 +503,7 @@ When you hike, staying together is paramount; never wander off alone.
 
 - **Second example:** For the goalie, keeping her eyes on the ball was paramount.
 - **Similar:** supreme, foremost, chief
-- **Opposite:** minor, unimportant
+- **Opposite:** unimportant, trivial, negligible
 - **Set "how important":** the most important of all
 - **Confusable with:** prominent, profound, redundant
 
@@ -524,7 +524,7 @@ The perilous path ran along the cliff edge, with a steep drop to the sea.
 
 *noun · core*
 
-**something that can be seen happening, often unusual**  
+**something that happens or exists and can be observed**  
 The northern lights are a phenomenon that paints the night sky green and purple.
 
 - **Second example:** Glowing ocean waves are a natural phenomenon caused by tiny living things that light up.
@@ -676,7 +676,7 @@ My brother hums the same song over and over just to provoke me.
 2. **a comeback after falling behind**  
    Down by twelve, our team made a huge rally in the fourth quarter to win.
 
-3. **a long exchange of hits in tennis or volleyball**  
+3. **a back-and-forth of hits in tennis or volleyball**  
    The crowd held its breath during a thirty-shot rally.
 
 - **Second example:** Hundreds of people came to the rally to save the old library.

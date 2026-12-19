@@ -1,15 +1,29 @@
 import { describe, expect, it } from 'vitest'
 import { findBlank } from './blank'
-import { checkFill, deckFormIndex, editDistance, normalizeAnswer, slipsAllowed } from './fill'
-import { WORDS, WORDS_BY_ID } from './words'
+import {
+  checkFill,
+  closeSetMates,
+  deckFormIndex,
+  editDistance,
+  normalizeAnswer,
+  retryHint,
+  slipsAllowed,
+} from './fill'
+import { PRECISION_SETS, WORDS, WORDS_BY_ID } from './words'
 
 const DECK = deckFormIndex(WORDS.map((w) => w.word))
+
+/** The close set-mates of a real deck word, as the fill-in card computes them. */
+function mates(id: string) {
+  const word = WORDS_BY_ID.get(id)!
+  return closeSetMates(word, word.precisionSet ? (PRECISION_SETS.get(word.precisionSet.name) ?? []) : [])
+}
 
 /** Grade `typed` against a real deck word's fill-in sentence. */
 function grade(id: string, typed: string) {
   const word = WORDS_BY_ID.get(id)!
   const blank = findBlank(word.example2, word.word)!
-  return checkFill(typed, word, blank, DECK)
+  return checkFill(typed, word, blank, DECK, mates(id))
 }
 
 describe('normalizing a typed answer', () => {
@@ -67,6 +81,31 @@ describe('grading a fill-in answer', () => {
   it('treats a listed synonym as a retry, not a miss, even when it is a deck word', () => {
     expect(grade('abundant', 'plentiful')?.outcome).toBe('synonym')
     expect(grade('verify', 'confirm')?.outcome).toBe('synonym')
+  })
+
+  it('treats a close word from the same precision set as a retry, not a miss', () => {
+    // "ample" in the blank for "abundant": close, but the set teaches the more precise choice.
+    expect(grade('abundant', 'ample')).toEqual({ outcome: 'neighbor', expected: 'abundant', otherWord: 'ample' })
+    expect(grade('terse', 'concise')?.outcome).toBe('neighbor')
+    expect(grade('irate', 'indignant')?.outcome).toBe('neighbor')
+  })
+
+  it('still marks a set-mate that is an opposite wrong', () => {
+    expect(grade('abundant', 'scarce')).toMatchObject({ outcome: 'wrong', otherWord: 'scarce' })
+    expect(grade('sporadic', 'consistent')?.outcome).toBe('wrong')
+    expect(grade('notorious', 'obscure')?.outcome).toBe('wrong')
+  })
+
+  it('hints with the first letter, or more when his word starts the same way', () => {
+    expect(retryHint('primary', 'main')).toBe('p')
+    expect(retryHint('abundant', 'ample')).toBe('ab')
+    expect(retryHint('Conceded', ' conceived ')).toBe('conced')
+    // Never the whole word, even if he typed most of it.
+    expect(retryHint('emit', 'emits')).toBe('emi')
+  })
+
+  it('gives no close set-mates to a word outside any set', () => {
+    expect(mates('emit')).toEqual([])
   })
 
   it('marks an unrelated word wrong and reports the expected form', () => {

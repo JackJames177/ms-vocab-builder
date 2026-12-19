@@ -44,7 +44,7 @@ To change one, name the word and say what's wrong; I'll rewrite it and re-run th
 
 *noun · school*
 
-**a set of steps for doing something the right way**  
+**an official or usual set of steps for doing something**  
 Our fire drill procedure is simple: line up, stay quiet, and walk outside.
 
 - **Second example:** The science lab has a safety procedure for using the burners.
@@ -205,7 +205,7 @@ Sam refuted the rumor by showing everyone the real photo.
 The dial on the oven regulates how hot it gets inside.
 
 - **Second example:** Sweating helps your body regulate its heat on a hot day.
-- **Similar:** manage, govern, adjust
+- **Similar:** manage, control, govern, adjust
 - **Confusable with:** generate, simulate, replicate
 
 ## relatively
@@ -257,7 +257,7 @@ The pool restricts the deep end to strong swimmers.
 
 *adjective · school*
 
-**very strict and demanding**  
+**very thorough and demanding**  
 Training for the swim team is rigorous: two hours in the pool every morning.
 
 - **Second example:** Scientists use rigorous tests before they trust a new medicine.
@@ -379,11 +379,11 @@ In your report, synthesize facts from three books into one big idea.
 
 *adjective · school*
 
-**real enough to touch or clearly see**  
+**real enough to touch, or clear enough to measure**  
 A trophy is a tangible reward you can hold in your hands.
 
 - **Second example:** After a month of practice, I saw tangible progress in my drawing.
-- **Similar:** touchable, concrete, physical
+- **Similar:** touchable, concrete, physical, real
 - **Opposite:** abstract, imaginary
 - **Confusable with:** transient, negligible, durable
 
@@ -425,7 +425,7 @@ My dog has a tendency to bark at every squirrel.
 
 *noun · school*
 
-1. **a nervous or uneasy feeling between people**  
+1. **a nervous or uneasy feeling, often between people**  
    You could feel the tension in the room before the coach read the team list.
 
 2. **tightness in a rope, wire, or muscle**  
@@ -452,19 +452,22 @@ Our plans for Saturday are tentative; they depend on the weather.
 
 *noun · school*
 
-**the message or life lesson a story shares**  
+**a big idea or message that runs through a story**  
 The theme of the book is that true friends stick together.
 
 - **Second example:** Courage is a theme that comes up in all of her stories.
-- **Similar:** message, lesson, moral
+- **Similar:** message, central idea, main idea
 - **Confusable with:** thesis, theory, tendency
 
 ## theory
 
 *noun · school*
 
-**an explanation of why something happens, based on evidence**  
-The theory of gravity explains why the planets circle the sun.
+1. **a well-tested explanation backed by lots of evidence**  
+   The theory of gravity explains why the planets circle the sun.
+
+2. **an everyday guess about why something happened**  
+   My theory is that the dog hid my missing sock, since he loves to steal laundry.
 
 - **Second example:** The theory that Earth's crust is made of moving plates explains why earthquakes happen.
 - **Similar:** explanation, idea, model
@@ -599,11 +602,11 @@ His directions were so vague that we got lost twice.
 
 *verb · school*
 
-**to show that something is true or right**  
+**to back up something with good evidence or reasons**  
 The experiment validated our idea that plants grow toward light.
 
 - **Second example:** The tally chart validated Leah's guess: tacos really were the class's favorite lunch.
-- **Similar:** prove, support, back
+- **Similar:** confirm, support, back up
 - **Confusable with:** evaluate, replicate, facilitate
 
 ## variable

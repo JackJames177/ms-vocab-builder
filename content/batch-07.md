@@ -112,7 +112,7 @@ The new playground had a big impact; many more kids play outside now.
 
 *adjective · school*
 
-**suggested but not said out loud**  
+**hinted at but not stated directly**  
 Mom didn't say no, but her frown was an implicit warning.
 
 - **Second example:** The message in the story is implicit: being kind matters more than winning.
@@ -260,8 +260,11 @@ The heart and lungs are internal organs, protected by the ribs.
 
 *noun · school*
 
-**when what is said or what happens is opposite to what's expected**  
-In a funny bit of irony, the swim coach couldn't swim.
+1. **when what happens is the opposite of what you'd expect**  
+   In a funny bit of irony, the swim coach couldn't swim.
+
+2. **saying the opposite of what you really mean**  
+   Rain poured down all day. Dad said, 'Great day for a picnic,' with irony in his voice.
 
 - **Second example:** It was pure irony when the umbrella shop's roof started leaking.
 - **Similar:** twist, reversal, sarcasm
@@ -346,7 +349,7 @@ We modified the recipe by using honey instead of sugar.
 1. **the push that keeps something moving forward or growing**  
    After two quick goals, our team had all the momentum.
 
-2. **the amount of motion an object has from its mass and speed**  
+2. **an object's mass times its speed, in the direction it moves**  
    The heavy sled had so much momentum that it slid across the whole pond.
 
 - **Second example:** The plan for a new skatepark gained momentum when hundreds of kids signed up to help.
@@ -440,7 +443,7 @@ The lake has numerous islands, so we explored a new one each day.
 
 *adjective · school*
 
-**no longer used because something newer replaced it**  
+**out of date and no longer used or useful**  
 Flip phones are almost obsolete now that most people have smartphones.
 
 - **Second example:** The old map was obsolete; half the roads on it had changed.
@@ -463,7 +466,7 @@ A fallen tree was an obstacle on the trail, so we climbed over it.
 
 *noun · school*
 
-**something that seems impossible but may still be true**  
+**a statement that seems to go against itself but may be true**  
 Here's a paradox: the more you learn, the more you realize you don't know.
 
 - **Second example:** The saying 'less is more' is a paradox: it sounds wrong, yet fewer words often make writing stronger.
@@ -523,7 +526,7 @@ Telling the story from the dog's perspective made it funny.
 
 *noun · school*
 
-**one step in a longer process, like a life cycle**  
+**one part or period in a longer process or cycle**  
 Learning to crawl is one phase of a baby's growth; walking comes next.
 
 - **Second example:** The moon goes through phases, from a thin sliver to a full circle.
@@ -584,7 +587,7 @@ I had previously visited the zoo, so I knew where the penguins were.
 1. **main; most important**  
    The primary reason I joined the team was to make new friends.
 
-2. **made by someone who was there when it happened**  
+2. **made at the time it happened, or by someone who was there**  
    A diary kept by a pioneer kid on the trail west is a primary source, since she was really there.
 
 - **Second example:** The river is the primary water supply for our town, so a dry summer worries everyone.
@@ -633,7 +636,7 @@ You need prior permission from a parent to go on the field trip.
 
 *verb · school*
 
-**to decide what matters most and do it first**  
+**to decide what matters most and put it first**  
 With three tests this week, I prioritized studying for math, my hardest class.
 
 - **Second example:** Coach told us to prioritize sleep before the big game.

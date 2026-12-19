@@ -36,7 +36,7 @@ supplied. To change a school word, say "swap X for Y" or "drop X".
 
 **Verbs (89):** accumulate, acquire, adapt, adopt, alleviate⁺, allocate, alter, anticipate, approach\*, articulate\*, assert, associate, assume, attribute⁺\*, cite, clarify, collaborate, compel, comprehend, conduct\*, confirm, conserve⁺, contaminate⁺, contemplate⁺, contrast\*, converge⁺, coordinate\*, depict⁺, derive⁺, deteriorate, deviate, diminish, dispute, diverge⁺, dominate, elaborate\*, eliminate, emerge, encounter, enhance, erode⁺, establish, evaluate, evoke⁺, evolve, exaggerate, exceed, exclude, expose⁺\*, extract⁺, facilitate, fluctuate, foreshadow⁺, formulate, generate, hinder, incorporate, inhabit⁺, inhibit, integrate, justify, lament⁺, maintain, manipulate\*, modify, negotiate, perceive, persevere, prevail⁺, prioritize, proceed, propose, pursue, refine⁺, refute, regulate, replicate, resolve, restrict, simulate⁺, speculate, substitute\*, sustain⁺, synthesize, transform, transmit⁺, undermine, validate, verify
 
-**Nouns (54):** alternative, anecdote⁺, anomaly, aspect, bias, catalyst\*, category, commentary, compromise, concept, conclusion\*, connotation, consensus⁺, context, correlation, counterargument, deficit⁺, dilemma, discrepancy, duration⁺, element\*, factor\*, function\*, hierarchy, impact, initiative, inquiry, integrity\*, irony, legacy, momentum\*, motive, nuance, obstacle, paradox, perspective, phase⁺, premise, principal\*, principle, procedure, proportion\*, prospect, proximity⁺, rationale, surplus⁺, technique, tendency, tension\*, theme, theory, thesis, trait, variable\*
+**Nouns (54):** alternative, anecdote⁺, anomaly, aspect, bias, catalyst\*, category, commentary, compromise, concept, conclusion\*, connotation, consensus⁺, context, correlation, counterargument, deficit⁺, dilemma, discrepancy, duration⁺, element\*, factor\*, function\*, hierarchy, impact, initiative, inquiry, integrity\*, irony\*, legacy, momentum\*, motive, nuance, obstacle, paradox, perspective, phase⁺, premise, principal\*, principle, procedure, proportion\*, prospect, proximity⁺, rationale, surplus⁺, technique, tendency, tension\*, theme, theory\*, thesis, trait, variable\*
 
 **Adjectives (52):** abrupt⁺, abstract, accurate, adjacent⁺, appropriate, arbitrary, capable, coherent, complex, controversial, crucial, definitive, deliberate⁺\*, dense⁺\*, diverse, dynamic⁺, efficient, exceptional, explicit, external, feasible, figurative⁺, fundamental⁺, futile⁺, genuine, implicit, infinite⁺, initial\*, innate⁺, internal, mutual⁺, numerous, objective\*, obsolete⁺, parallel⁺\*, precise, primary\*, prior, profound, prominent⁺, redundant, rigorous, simultaneous⁺, stagnant⁺, subjective, tangible⁺, tedious⁺, tentative, transparent⁺\*, uniform⁺\*, vague⁺, vulnerable
 
@@ -54,7 +54,7 @@ supplied. To change a school word, say "swap X for Y" or "drop X".
 - words a 6th grader already uses: deny, occur, refer, participate, debate,
   influence, advantage, attitude, role, version, dialogue.
 
-## Planned second meanings (52)
+## Planned second meanings (54)
 
 | Word | Tier | Second meaning |
 |---|---|---|
@@ -74,7 +74,7 @@ supplied. To change a school word, say "swap X for Y" or "drop X".
 | novel | 1 | also a long story (noun) |
 | obscure | 1 | also hard to understand |
 | pitch | 1 | also a throw; a soccer field; an idea presented to win support |
-| rally | 1 | also a comeback; a long exchange of hits in tennis |
+| rally | 1 | also a comeback; a back-and-forth of hits in tennis |
 | sound | 1 | also a noise |
 | stem | 1 | also part of a plant; to stop, as in stem the flow |
 | temper | 1 | also mood, especially anger (noun) |
@@ -84,29 +84,31 @@ supplied. To change a school word, say "swap X for Y" or "drop X".
 | approach | 3 | also a way of dealing with something (noun) |
 | articulate | 3 | also able to speak clearly (adjective) |
 | attribute | 3 | also a quality or feature (noun) |
-| catalyst | 3 | also something that speeds up a chemical reaction |
+| catalyst | 3 | also a substance that speeds up a chemical reaction without being used up |
 | conclusion | 3 | also the last part of something |
 | conduct | 3 | also behavior (noun); to let heat or electricity pass through |
 | contrast | 3 | also a big difference between things (noun) |
 | coordinate | 3 | also one of the numbers that place a point on a graph (noun) |
 | deliberate | 3 | also to think carefully before deciding (verb) |
-| dense | 3 | also hard to understand |
+| dense | 3 | also hard to understand; heavy for its size (science) |
 | elaborate | 3 | also detailed and complicated (adjective) |
-| element | 3 | also a basic substance like oxygen or gold (science) |
+| element | 3 | also a substance made of one kind of atom, like oxygen or gold (science) |
 | expose | 3 | also to leave without protection |
 | factor | 3 | also a number that divides evenly into another (math) |
 | function | 3 | also a math rule that pairs inputs with outputs |
 | initial | 3 | also the first letter of a name (noun) |
 | integrity | 3 | also being whole and strong, like a bridge |
+| irony | 3 | also saying the opposite of what you really mean |
 | manipulate | 3 | also to change something on purpose in an experiment (science) |
-| momentum | 3 | also the push a moving thing has (science) |
+| momentum | 3 | also mass times speed, in the direction of motion (science) |
 | objective | 3 | also a goal (noun) |
 | parallel | 3 | also similar in some way |
-| primary | 3 | also made by someone who was there, as in a primary source |
+| primary | 3 | also made at the time or by someone who was there, as in a primary source |
 | principal | 3 | also main or most important (adjective) |
 | proportion | 3 | also two equal ratios (math) |
 | substitute | 3 | also a player or teacher who fills in (noun) |
 | tension | 3 | also tightness in a rope or muscle |
+| theory | 3 | also an everyday guess about why something happened |
 | transparent | 3 | also honest and open |
 | uniform | 3 | also matching clothes for a team or school (noun) |
 | variable | 3 | also likely to change (adjective) |

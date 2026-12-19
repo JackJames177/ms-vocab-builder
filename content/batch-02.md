@@ -54,7 +54,7 @@ Our art teacher gave each painting a short critique, with one strength and one f
 
 *adjective · stretch*
 
-**believing people only act for selfish reasons**  
+**expecting people to act for selfish reasons**  
 Jay is so cynical that he thinks the new kid is only nice to get free snacks.
 
 - **Second example:** The cynical old wizard was sure his helper was only being nice to steal his spell book.
@@ -95,7 +95,7 @@ The defiant toddler folded his arms and would not put on his shoes.
 Dejected after losing the spelling bee, Omar sat quietly on the bus ride home.
 
 - **Second example:** The team walked off the field dejected, heads down, after the last-second goal.
-- **Similar:** discouraged, downcast, gloomy, sad
+- **Similar:** discouraged, sad, gloomy, disappointed
 - **Opposite:** cheerful, hopeful
 - **Word parts:** de (down) + ject (throw) (family: ject = throw)
 - **Confusable with:** bewildered, defiant, deliberate
@@ -230,7 +230,7 @@ Rosa was elated when she found out she made the all-star team.
 - **Second example:** Elated by the snow day, the twins ran outside in their pajamas.
 - **Similar:** thrilled, overjoyed, ecstatic, excited
 - **Opposite:** miserable, crushed
-- **Set "happiness":** bursting with happy excitement inside
+- **Set "happiness":** bursting with happy excitement
 - **Confusable with:** eloquent, irate, exasperated
 
 ## eloquent
@@ -250,7 +250,7 @@ Her eloquent speech about saving the park made the whole crowd clap.
 
 *verb · core*
 
-**to send out light, heat, sound, or a smell**  
+**to send out light, heat, sound, gas, or smells**  
 Fireflies emit a soft glow on summer nights in our backyard.
 
 - **Second example:** The smoke detector will emit a loud beep when its battery is low.
@@ -329,10 +329,10 @@ The seesaw reached equilibrium when the heavier kid scooted closer to the middle
 
 *adjective · stretch*
 
-**fair to everyone**  
-To be equitable, Mom gave each of us the same number of chores.
+**fair to everyone, even if not exactly equal**  
+Mom keeps our chores equitable: my older brother mows the lawn, and I water the plants.
 
-- **Second example:** The coach made an equitable plan so every player got the same time on the field.
+- **Second example:** The teacher's equitable plan gave bigger groups more supplies, so each group had what it needed.
 - **Similar:** fair, just, even-handed
 - **Opposite:** unfair, biased
 - **Word parts:** equ (equal) + itable (able to be) (family: equ = equal)
@@ -361,7 +361,7 @@ The bus driver's erratic schedule meant we never knew when to wait at the stop.
 - **Second example:** Our quarterback's passes were erratic: one sailed over everyone's heads, and the next bounced off the grass.
 - **Similar:** unpredictable, irregular, uneven
 - **Opposite:** consistent, steady
-- **Set "how often":** all over the place, with no pattern
+- **Set "how often":** all over the place and hard to predict
 - **Confusable with:** dynamic, arbitrary, impulsive
 
 ## erupt
@@ -599,7 +599,7 @@ The sled hurtled down the icy hill and crashed into a snowbank.
 
 *noun · core*
 
-**an idea that can be tested**  
+**a possible explanation or prediction that can be tested**  
 Our hypothesis was that plants grow faster with music, so we tested it for a month.
 
 - **Second example:** Each team wrote a hypothesis about which paper towel would soak up the most water.
@@ -664,7 +664,7 @@ When Mom asked if my room was clean, she was implying that it wasn't.
 
 *verb · core*
 
-**to force a rule or a job on others**  
+**to force a rule, limit, or punishment on others**  
 The coach imposed a new rule: no phones on the bus to games.
 
 - **Second example:** After the food fight, the lunch monitor imposed a silent lunch for the rest of the week.

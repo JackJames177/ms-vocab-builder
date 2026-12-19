@@ -53,11 +53,11 @@ To change one, name the word and say what's wrong; I'll rewrite it and re-run th
 
 *noun · school*
 
-**a connection where two things change together**  
-We found a correlation between hours of sleep and test scores.
+**when two things change together, though one may not cause the other**  
+Ice cream sales and sunburns rise together, but that correlation doesn't mean ice cream causes sunburns.
 
-- **Second example:** There's a correlation between hot days and how much ice cream the shop sells.
-- **Similar:** link, relationship, connection
+- **Second example:** Our class graph showed a correlation: the colder the day, the fewer kids played outside at recess.
+- **Similar:** link, pattern, relationship, connection
 - **Confusable with:** connotation, proportion, consensus
 
 ## counterargument
@@ -132,6 +132,9 @@ The photo finish gave a definitive answer: Ava won by an inch.
 2. **hard to understand**  
    The science article was so dense that I had to read it twice.
 
+3. **heavy for its size**  
+   A golf ball is denser than a ping-pong ball, so it sinks in water while the ping-pong ball floats.
+
 - **Second example:** A dense crowd filled the stadium, so we squeezed through to our seats.
 - **Similar:** thick, compact, crowded
 - **Opposite:** sparse, thin
@@ -163,7 +166,7 @@ Maple syrup is derived from the sap of maple trees.
 
 *verb · school*
 
-**to slowly get worse**  
+**to get worse in condition or quality**  
 Left out in the rain, the cardboard fort deteriorated into a soggy mess.
 
 - **Second example:** The weather deteriorated, so the coach called off practice.
@@ -281,7 +284,7 @@ We stayed inside for the duration of the thunderstorm.
 
 *adjective · school*
 
-**full of energy and always changing**  
+**full of energy, or changing a lot**  
 Our dynamic coach kept practice fun with new drills every day.
 
 - **Second example:** A city is a dynamic place, with new shops opening every month.
@@ -322,8 +325,8 @@ Packing my bag the night before is efficient; it saves ten minutes every morning
 1. **one basic part of something bigger**  
    Surprise is a key element of a good magic trick.
 
-2. **a basic substance, like gold or oxygen**  
-   Oxygen is an element that we need to breathe.
+2. **a substance made of just one kind of atom, like oxygen**  
+   Gold is an element, so a pure gold nugget is made of nothing but gold atoms.
 
 - **Second example:** Every story has the same basic elements: characters, a setting, and a problem to solve.
 - **Similar:** piece, component, ingredient
@@ -345,7 +348,7 @@ Mom eliminated sugary cereal from our breakfast, so now we eat oatmeal.
 
 *verb · school*
 
-**to appear after being hidden**  
+**to appear from out of sight, or to become known**  
 A moth emerged from its cocoon and slowly opened its wings.
 
 - **Second example:** After weeks of rain, the sun finally emerged from behind the clouds.
@@ -428,7 +431,7 @@ The smell of pine trees always evokes memories of camping with Grandpa.
 
 *verb · school*
 
-**to change slowly over a long time**  
+**to change and develop over time**  
 Over millions of years, whales evolved from animals that once walked on land.
 
 - **Second example:** Our club's simple idea evolved into a huge school-wide event.
@@ -439,7 +442,7 @@ Over millions of years, whales evolved from animals that once walked on land.
 
 *verb · school*
 
-**to make something seem bigger or better than it is**  
+**to make something seem bigger, better, or worse than it is**  
 Max exaggerates; he said the fish he caught was as big as a car.
 
 - **Second example:** Don't exaggerate the story. Just say what really happened.
@@ -580,7 +583,7 @@ Building a tree house in one weekend is feasible if Dad helps.
 
 *adjective · school*
 
-**using words in a creative way, not their exact meaning**  
+**using words in a way that isn't meant word for word**  
 'It's raining cats and dogs' is a figurative way to say it's raining hard.
 
 - **Second example:** When Coach said we had fire in our bellies, he was being figurative.

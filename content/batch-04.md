@@ -73,13 +73,13 @@ The puppy wouldn't relinquish my sock, no matter how many treats I offered.
 
 *adjective · core*
 
-**not wanting to do something, so slow to do it**  
+**not wanting to do something**  
 Reluctant to leave the pool, the kids swam one more lap before getting out.
 
 - **Second example:** Our dog is always reluctant to get in the car, since it usually means the vet.
 - **Similar:** unwilling, grudging, slow
 - **Opposite:** eager, willing
-- **Set "willingness":** doesn't want to, so drags their feet
+- **Set "willingness":** doesn't want to, but may do it anyway
 - **Confusable with:** relevant, jubilant, resolute
 
 ## renowned
@@ -257,7 +257,7 @@ Her apology was sincere; you could tell she felt bad about the mix-up.
 
 *adjective · core*
 
-**doubting something until there is proof**  
+**doubting something until there is good evidence**  
 I was skeptical when my brother said he saw a bear in our backyard.
 
 - **Second example:** The judges were skeptical of the robot until it actually solved the maze.
@@ -309,26 +309,26 @@ The mood in the locker room was somber after we lost the championship.
 
 *adjective · core*
 
-**happening only now and then**  
+**happening once in a while, with no regular pattern**  
 We heard sporadic thunder all afternoon, but it never really rained.
 
 - **Second example:** His practice was sporadic, so his piano playing didn't improve much.
 - **Similar:** occasional, scattered, irregular
-- **Opposite:** constant, regular
-- **Set "how often":** only now and then, with long gaps
+- **Opposite:** constant, regular, consistent
+- **Set "how often":** every so often, at no set times
 - **Confusable with:** scarce, significant, stagnant
 
 ## steadfast
 
 *adjective · core*
 
-**loyal and not changing, even when it is hard**  
+**staying loyal or firm, even when it is hard**  
 My best friend stayed steadfast, sticking by me when everyone else left.
 
 - **Second example:** The steadfast fans cheered for their team through a whole losing season.
 - **Similar:** loyal, faithful, devoted
 - **Opposite:** disloyal, fickle
-- **Set "won't change":** staying loyal to a person or a cause
+- **Set "won't change":** loyal and firm through hard times
 - **Confusable with:** stagnant, sincere, tenacious
 
 ## stem
@@ -357,7 +357,7 @@ The stingy king kept all the gold for himself and gave the villagers nothing.
 
 - **Second example:** Don't be stingy with the popcorn; pass the bowl around!
 - **Similar:** cheap, selfish, tightfisted
-- **Opposite:** generous, giving
+- **Opposite:** generous, giving, extravagant
 - **Set "money":** unwilling to spend or share, which is a bad thing
 - **Confusable with:** smug, sullen, stagnant
 
@@ -467,13 +467,13 @@ The tenacious defender stuck to their best player like glue all game.
 
 *adjective · stretch*
 
-**so short that it seems unfriendly**  
+**using very few words, often in a way that seems rude**  
 Mom's terse text, 'Home. Now.', told me I was in trouble.
 
 - **Second example:** The coach gave a terse answer, 'We lost,' and walked away.
 - **Similar:** curt, clipped, short
-- **Opposite:** chatty, wordy
-- **Set "how many words":** short in a way that seems unfriendly
+- **Opposite:** chatty, wordy, verbose
+- **Set "how many words":** short in a way that can seem rude
 - **Confusable with:** tedious, timid, tentative
 
 ## thwart
@@ -607,7 +607,7 @@ My verbose essay was three pages long, but it only had one real idea.
 
 *noun · core*
 
-**a final decision or judgment**  
+**a final decision or judgment, like one made in court**  
 After tasting all the pies, the judges' verdict was that Grandma's apple pie won.
 
 - **Second example:** The class gave its verdict on the new lunch menu: thumbs down.
@@ -632,7 +632,7 @@ Our versatile player can play goalie, defense, or forward.
 
 *adjective · stretch*
 
-**longing for something you can't have**  
+**longing for something, with a gentle sadness**  
 Lily gave a wistful look at the puppies in the pet store window.
 
 - **Second example:** Watching the older kids leave for camp, my little brother felt wistful.
@@ -644,7 +644,7 @@ Lily gave a wistful look at the puppies in the pet store window.
 
 *adjective · core*
 
-1. **meant to make someone feel small or foolish**  
+1. **so harsh it makes someone feel small or foolish**  
    My sister gave me a withering look when I told her joke wrong in front of her friends.
 
 2. **drying up and shrinking**  
